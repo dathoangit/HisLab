@@ -1,0 +1,34 @@
+{
+  "scenarios": [
+    {
+      "id": "checkup-day-with-admin",
+      "title": "Danh sách KSK",
+      "note": "Gõ tên hợp đồng (ô diê, 133…) → chọn đúng danh sách nếu trùng. Lấy CheckUp trong ngày, map PatientHistory. Buổi: all | morning (1–12h) | afternoon (12–24h).",
+      "sql": "SELECT\n  ROW_NUMBER() OVER (ORDER BY c.receivedate, c.patientname) AS stt,\n  ct.name AS contract_name,\n  c.patientvalue AS patient_code,\n  c.patientname AS patient_name,\n  to_char(p.birthday, 'DD/MM/YYYY') AS birthday,\n  p.id_no AS cccd,\n  CASE p.his_gender\n    WHEN 'M' THEN 'Nam'\n    WHEN 'F' THEN 'Nữ'\n    ELSE COALESCE(p.his_gender::text, '')\n  END AS gender,\n  COALESCE(\n    NULLIF(TRIM(p.permanentaddress), ''),\n    NULLIF(TRIM(p.currentaddress), '')\n  ) AS address,\n  p.tel_no AS phone,\n  to_char(c.receivedate, 'DD/MM/YYYY HH24:MI') AS received_at\nFROM his_contract_checkup c\nJOIN his_contract ct\n  ON ct.his_contract_id = c.his_contract_id\nLEFT JOIN his_contract_patienthistory p\n  ON p.his_contract_patienthistory_id = c.his_contract_patienthistory_id\nWHERE ct.isactive = 'Y'\n  AND ct.isdeleted = 'N'\n  AND c.isactive = 'Y'\n  AND c.isdeleted = 'N'\n  AND ct.his_contract_id = {{contract_id}}\n  AND c.receivedate >= {{check_date}}::timestamp\n  AND c.receivedate < ({{check_date}}::date + 1)\n  AND (\n    {{session}} = 'all'\n    OR (\n      {{session}} = 'morning'\n      AND EXTRACT(HOUR FROM c.receivedate) >= 1\n      AND EXTRACT(HOUR FROM c.receivedate) < 12\n    )\n    OR (\n      {{session}} = 'afternoon'\n      AND EXTRACT(HOUR FROM c.receivedate) >= 12\n    )\n  )\nORDER BY c.receivedate, c.patientname",
+      "limit": 5000,
+      "params": [
+        {
+          "name": "contract_id",
+          "label": "Hợp đồng",
+          "type": "contract",
+          "required": true
+        },
+        {
+          "name": "check_date",
+          "label": "Ngày khám",
+          "type": "date",
+          "required": true,
+          "default": "2026-11-22"
+        },
+        {
+          "name": "session",
+          "label": "Thời gian khám",
+          "type": "text",
+          "required": true,
+          "default": "all"
+        }
+      ],
+      "updatedAt": "2026-11-22T04:15:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "capturedAt": "2026-11-21T07:16:25.126Z",
+  "source": {
+    "host": "172.16.16.23",
+    "port": 5432,
+    "database": "produce",
+    "user": "his_stpaul",
+    "schema": "adempiere",
+    "note": "HIS secondary readonly — same as MedLable / core-backup"
+  },
+  "postgresVersion": "PostgreSQL 11.12 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 4.8.5 20150623 (Red Hat 4.8.5-44), 64-bit",
+  "counts": {
+    "schemas": 2,
+    "databasesOnInstance": 12,
+    "relationsInSchema": 1846,
+    "baseTables": 1210,
+    "viewsAndOther": 636,
+    "hisPrefixTables": 337,
+    "adPrefixTables": 223,
+    "columns": 55113,
+    "indexes": 2891,
+    "foreignKeys": 0
+  },
+  "conventions": {
+    "softDelete": "isdeleted Y/N",
+    "softActive": "isactive Y/N",
+    "audit": [
+      "created",
+      "createdby",
+      "updated",
+      "updatedby",
+      "ad_client_id",
+      "ad_org_id"
+    ],
+    "pkPattern": "{table}_id (numeric)",
+    "uuidPattern": "{table}_uu",
+    "changelog": "adempiere.ad_changelog (watermark for core-backup CDC)"
+  },
+  "backupContext": {
+    "project": "/var/www/core-backup-worker-BE",
+    "profile": "adempiere",
+    "fullLayout": "runs/<runId>/produce/{full,append,cdc}/*.csv.zst",
+    "appendOnlyTables": [
+      "ad_changelog",
+      "ad_issue",
+      "ad_session",
+      "ad_pinstance",
+      "ad_pinstance_para",
+      "ad_recentitem",
+      "his_sign_history",
+      "his_sms"
+    ],
+    "docs": [
+      "/var/www/core-backup-worker-BE/docs/backup-databases.md",
+      "/var/www/core-backup-worker-BE/docs/his-database.md"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.log
+.DS_Store
+dist/
+.taste-skill/
+
+# Export data stays on server; never commit
+exports/*
+!exports/.gitkeep
+!exports/.gitignore

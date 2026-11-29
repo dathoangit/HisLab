@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HIS lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" /> <!-- taste-skill-ignore: mono is the dealt face for IDs -->
+    <link rel="stylesheet" href="/app.css?v=20261122e" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <p class="mark">HIS lab</p>
+          <p class="scope" id="scope">adempiere · chỉ đọc</p>
+        </div>
+        <nav class="nav" aria-label="Khu vực">
+          <button type="button" class="nav-item" id="nav-scenarios" aria-current="page">Kịch bản</button>
+          <button type="button" class="nav-item" id="nav-exports">Tệp xuất</button>
+        </nav>
+        <div id="scenario-nav">
+          <p class="group" id="scenario-count">Kịch bản</p>
+          <ul class="scenario-list" id="scenario-list"></ul>
+          <p class="hint">Kịch bản do agent thêm. Trên web chỉ điền tham số rồi chạy.</p>
+        </div>
+        <button type="button" class="text sign-out" id="sign-out" hidden>Thoát</button>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <button type="button" class="ghost menu" id="menu" aria-expanded="false">Danh sách</button>
+          <label class="search" id="scenario-search">
+            <span class="sr">Tìm kịch bản</span>
+            <input id="filter" type="search" placeholder="Tìm theo tên hoặc mã" autocomplete="off" />
+          </label>
+          <div class="topbar-actions" id="exports-search" hidden>
+            <button type="button" class="ghost" id="refresh-exports">Làm mới</button>
+          </div>
+        </header>
+        <main class="sheet">
+          <section id="login" class="login">
+            <h1>Vào bàn làm việc</h1>
+            <p class="lede">Token trong file .env, khóa HIS_LAB_UI_TOKEN. Chỉ chạy kịch bản agent đã chuẩn bị.</p>
+            <form id="login-form">
+              <label for="token">Token</label>
+              <input id="token" name="token" type="password" autocomplete="current-password" required />
+              <button type="submit" class="primary">Vào</button>
+              <p class="error" id="login-error" role="alert"></p>
+            </form>
+          </section>
+          <section id="bench" hidden>
+            <div class="bench-head">
+              <div class="title-copy">
+                <h1 id="heading">Chọn kịch bản</h1>
+                <p class="note-line" id="note"></p>
+              </div>
+              <p class="lead">
+                <span class="lead-label">Tổng danh sách</span>
+                <span class="lead-value" id="row-count">—</span>
+              </p>
+            </div>
+
+            <div id="params-panel" class="params-panel" hidden>
+              <div class="statement-head">
+                <h2 id="params-title">Tham số</h2>
+              </div>
+              <div class="params-grid" id="params-fields"></div>
+              <div class="action-bar">
+                <p class="finding" id="finding">Chọn một kịch bản ở danh sách bên trái.</p>
+                <div class="title-actions">
+                  <button type="button" class="ghost" id="count-total" disabled>Lấy tổng</button>
+                  <button type="button" class="ghost" id="run-scenario" disabled>Chạy</button>
+                  <button type="button" class="primary" id="run" disabled>Tải xlsx</button>
+                </div>
+              </div>
+            </div>
+
+            <section class="preview" aria-labelledby="preview-title">
+              <h2 id="preview-title">Kết quả</h2>
+              <div id="preview-body">
+                <p class="empty">Điền tham số bên trên, rồi Lấy tổng / Chạy / Tải xlsx.</p>
+              </div>
+            </section>
+          </section>
+          <section id="exports-view" hidden>
+            <div class="title-row exports-title">
+              <div class="title-copy">
+                <h1>Tệp xuất</h1>
+                <p class="finding" id="exports-finding">File CSV, JSON, XLSX trong thư mục exports/.</p>
+              </div>
+              <p class="lead">
+                <span class="lead-label">Số file</span>
+                <span class="lead-value" id="exports-count">—</span>
+              </p>
+            </div>
+            <div id="exports-body" class="exports-body">
+              <p class="empty">Chưa có file export.</p>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="/app.js?v=20261122e" type="module"></script>
+  </body>
+</html>

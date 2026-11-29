@@ -1,0 +1,17 @@
+[Unit]
+Description=HIS lab scenario UI (readonly)
+After=network.target
+
+[Service]
+Type=simple
+User=xp-cntt-server
+Group=xp-cntt-server
+WorkingDirectory=/var/www/his-lab
+ExecStart=/home/xp-cntt-server/.nvm/versions/node/v24.22.0/bin/node /var/www/his-lab/node_modules/tsx/dist/cli.mjs src/ui/server.ts
+Restart=on-failure
+RestartSec=3
+KillSignal=SIGTERM
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target

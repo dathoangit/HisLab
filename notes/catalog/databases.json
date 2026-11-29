@@ -1,0 +1,50 @@
+[
+  {
+    "datname": "produce",
+    "size": "1561 GB"
+  },
+  {
+    "datname": "signer",
+    "size": "83 GB"
+  },
+  {
+    "datname": "file_service",
+    "size": "36 GB"
+  },
+  {
+    "datname": "html_editor",
+    "size": "32 GB"
+  },
+  {
+    "datname": "produce_old",
+    "size": "21 GB"
+  },
+  {
+    "datname": "produce_bak",
+    "size": "20 GB"
+  },
+  {
+    "datname": "phat_thuoc",
+    "size": "2301 MB"
+  },
+  {
+    "datname": "isofh_pay",
+    "size": "1226 MB"
+  },
+  {
+    "datname": "medical_incident",
+    "size": "86 MB"
+  },
+  {
+    "datname": "research_management",
+    "size": "12 MB"
+  },
+  {
+    "datname": "vital_signs",
+    "size": "8981 kB"
+  },
+  {
+    "datname": "postgres",
+    "size": "8053 kB"
+  }
+]

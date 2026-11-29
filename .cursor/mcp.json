@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "his-lab": {
+      "type": "stdio",
+      "command": "/home/xp-cntt-server/.nvm/versions/node/v24.22.0/bin/yarn",
+      "args": ["--cwd", "/var/www/his-lab", "mcp"]
+    }
+  }
+}

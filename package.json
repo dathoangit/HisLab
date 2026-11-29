@@ -1,0 +1,30 @@
+{
+  "name": "his-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal readonly HIS workspace + MCP for Cursor Remote SSH",
+  "type": "module",
+  "scripts": {
+    "mcp": "tsx src/mcp/index.ts",
+    "ui": "tsx src/ui/server.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "catalog": "tsx scripts/dump-catalog.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "yarn@1.22.22",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

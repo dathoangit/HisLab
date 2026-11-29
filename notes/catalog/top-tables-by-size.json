@@ -1,0 +1,322 @@
+[
+  {
+    "table_schema": "adempiere",
+    "table_name": "ad_changelog",
+    "table_type": "BASE TABLE",
+    "approx_rows": "2767974912",
+    "total_bytes": "1167378776064",
+    "total_pretty": "1087 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "ad_issue",
+    "table_type": "BASE TABLE",
+    "approx_rows": "116731024",
+    "total_bytes": "115318833152",
+    "total_pretty": "107 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_service_product",
+    "table_type": "BASE TABLE",
+    "approx_rows": "44070568",
+    "total_bytes": "71979311104",
+    "total_pretty": "67 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_130_xml3",
+    "table_type": "BASE TABLE",
+    "approx_rows": "33118044",
+    "total_bytes": "27554127872",
+    "total_pretty": "26 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_patienthistory",
+    "table_type": "BASE TABLE",
+    "approx_rows": "3660254",
+    "total_bytes": "21892390912",
+    "total_pretty": "20 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_130_xml4",
+    "table_type": "BASE TABLE",
+    "approx_rows": "40991352",
+    "total_bytes": "21500764160",
+    "total_pretty": "20 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_service_medicaltest",
+    "table_type": "BASE TABLE",
+    "approx_rows": "12580070",
+    "total_bytes": "21405949952",
+    "total_pretty": "20 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_storage_document",
+    "table_type": "BASE TABLE",
+    "approx_rows": "21107708",
+    "total_bytes": "20883415040",
+    "total_pretty": "19 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_service_diagnosticimage",
+    "table_type": "BASE TABLE",
+    "approx_rows": "9614210",
+    "total_bytes": "20374528000",
+    "total_pretty": "19 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_service_detail",
+    "table_type": "BASE TABLE",
+    "approx_rows": "35462840",
+    "total_bytes": "17335754752",
+    "total_pretty": "16 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_79a_xml4",
+    "table_type": "BASE TABLE",
+    "approx_rows": "31511408",
+    "total_bytes": "14193123328",
+    "total_pretty": "13 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_79a_xml3",
+    "table_type": "BASE TABLE",
+    "approx_rows": "22710958",
+    "total_bytes": "14050869248",
+    "total_pretty": "13 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "ad_session",
+    "table_type": "BASE TABLE",
+    "approx_rows": "20547496",
+    "total_bytes": "13374865408",
+    "total_pretty": "12 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_130_xml2",
+    "table_type": "BASE TABLE",
+    "approx_rows": "17112312",
+    "total_bytes": "12124446720",
+    "total_pretty": "11 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "ad_pinstance_para",
+    "table_type": "BASE TABLE",
+    "approx_rows": "43715012",
+    "total_bytes": "12069216256",
+    "total_pretty": "11 GB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_sign_history",
+    "table_type": "BASE TABLE",
+    "approx_rows": "23717698",
+    "total_bytes": "10600775680",
+    "total_pretty": "10110 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_79a_xml2",
+    "table_type": "BASE TABLE",
+    "approx_rows": "17181264",
+    "total_bytes": "9899450368",
+    "total_pretty": "9441 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_invoice",
+    "table_type": "BASE TABLE",
+    "approx_rows": "6633834",
+    "total_bytes": "7436271616",
+    "total_pretty": "7092 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_checkup",
+    "table_type": "BASE TABLE",
+    "approx_rows": "3987046",
+    "total_bytes": "5881708544",
+    "total_pretty": "5609 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "ad_pinstance",
+    "table_type": "BASE TABLE",
+    "approx_rows": "13518476",
+    "total_bytes": "5537816576",
+    "total_pretty": "5281 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_service_group",
+    "table_type": "BASE TABLE",
+    "approx_rows": "11573553",
+    "total_bytes": "5388509184",
+    "total_pretty": "5139 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "ad_attachment",
+    "table_type": "BASE TABLE",
+    "approx_rows": "81140",
+    "total_bytes": "5097799680",
+    "total_pretty": "4862 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_130_xml1",
+    "table_type": "BASE TABLE",
+    "approx_rows": "4824144",
+    "total_bytes": "5055201280",
+    "total_pretty": "4821 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_service_bed",
+    "table_type": "BASE TABLE",
+    "approx_rows": "4899531",
+    "total_bytes": "4512382976",
+    "total_pretty": "4303 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_storage_documentline",
+    "table_type": "BASE TABLE",
+    "approx_rows": "6613174",
+    "total_bytes": "3382075392",
+    "total_pretty": "3225 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_invoice_total",
+    "table_type": "BASE TABLE",
+    "approx_rows": "4418493",
+    "total_bytes": "3209601024",
+    "total_pretty": "3061 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_patient_disease",
+    "table_type": "BASE TABLE",
+    "approx_rows": "8368290",
+    "total_bytes": "3065053184",
+    "total_pretty": "2923 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_medicalrecordline",
+    "table_type": "BASE TABLE",
+    "approx_rows": "3172166",
+    "total_bytes": "2980601856",
+    "total_pretty": "2843 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_79a_xml1",
+    "table_type": "BASE TABLE",
+    "approx_rows": "2407905",
+    "total_bytes": "2978963456",
+    "total_pretty": "2841 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_patient",
+    "table_type": "BASE TABLE",
+    "approx_rows": "1195547",
+    "total_bytes": "2722439168",
+    "total_pretty": "2596 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_130_xml_checkin",
+    "table_type": "BASE TABLE",
+    "approx_rows": "2305775",
+    "total_bytes": "2299650048",
+    "total_pretty": "2193 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_qrcode",
+    "table_type": "BASE TABLE",
+    "approx_rows": "871978",
+    "total_bytes": "2243174400",
+    "total_pretty": "2139 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_changepatienttype",
+    "table_type": "BASE TABLE",
+    "approx_rows": "3773381",
+    "total_bytes": "1994743808",
+    "total_pretty": "1902 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_79a_xml5",
+    "table_type": "BASE TABLE",
+    "approx_rows": "2585564",
+    "total_bytes": "1679777792",
+    "total_pretty": "1602 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_patient_evolution",
+    "table_type": "BASE TABLE",
+    "approx_rows": "2451042",
+    "total_bytes": "1491214336",
+    "total_pretty": "1422 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_einvoice_manager",
+    "table_type": "BASE TABLE",
+    "approx_rows": "4000618",
+    "total_bytes": "1457397760",
+    "total_pretty": "1390 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_130_xml5",
+    "table_type": "BASE TABLE",
+    "approx_rows": "1549873",
+    "total_bytes": "1373659136",
+    "total_pretty": "1310 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_prescription",
+    "table_type": "BASE TABLE",
+    "approx_rows": "3106309",
+    "total_bytes": "1009573888",
+    "total_pretty": "963 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_servicepackage_history",
+    "table_type": "BASE TABLE",
+    "approx_rows": "2086759",
+    "total_bytes": "852647936",
+    "total_pretty": "813 MB"
+  },
+  {
+    "table_schema": "adempiere",
+    "table_name": "his_service_other",
+    "table_type": "BASE TABLE",
+    "approx_rows": "875291",
+    "total_bytes": "823025664",
+    "total_pretty": "785 MB"
+  }
+]
